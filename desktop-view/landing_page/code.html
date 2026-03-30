@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>KINETIC | Your Next Step Starts Here</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800;900&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-dim": "#0a0f13",
+                        "on-secondary-fixed": "#003270",
+                        "error-container": "#b92902",
+                        "on-tertiary-fixed": "#281300",
+                        "tertiary": "#ffa84f",
+                        "secondary": "#679cff",
+                        "on-primary-container": "#365700",
+                        "on-tertiary-fixed-variant": "#573000",
+                        "surface": "#0a0f13",
+                        "on-error-container": "#ffd2c8",
+                        "background": "#0a0f13",
+                        "on-primary": "#3d6100",
+                        "surface-bright": "#262d33",
+                        "on-secondary-container": "#f7f7ff",
+                        "on-primary-fixed-variant": "#3d6200",
+                        "primary-container": "#a2f31f",
+                        "inverse-surface": "#f7f9ff",
+                        "tertiary-dim": "#ea8900",
+                        "primary-dim": "#95e400",
+                        "outline": "#72767b",
+                        "secondary-fixed": "#bed2ff",
+                        "surface-container-lowest": "#000000",
+                        "error-dim": "#d53d18",
+                        "surface-container-highest": "#21262c",
+                        "surface-variant": "#21262c",
+                        "on-error": "#450900",
+                        "surface-container-low": "#0f1418",
+                        "on-secondary": "#001f4a",
+                        "primary-fixed-dim": "#95e400",
+                        "on-secondary-fixed-variant": "#004da6",
+                        "tertiary-fixed": "#ff9817",
+                        "on-background": "#f1f4fa",
+                        "secondary-dim": "#0070eb",
+                        "secondary-container": "#005bc1",
+                        "surface-container-high": "#1b2026",
+                        "inverse-on-surface": "#51555a",
+                        "primary": "#bcff5f",
+                        "outline-variant": "#44484d",
+                        "on-primary-fixed": "#294300",
+                        "tertiary-fixed-dim": "#ee8b00",
+                        "on-surface-variant": "#a8abb1",
+                        "surface-container": "#151a1f",
+                        "error": "#ff7351",
+                        "tertiary-container": "#fe9400",
+                        "on-surface": "#f1f4fa",
+                        "secondary-fixed-dim": "#a9c4ff",
+                        "on-tertiary-container": "#482600",
+                        "surface-tint": "#bcff5f",
+                        "primary-fixed": "#a2f31f",
+                        "inverse-primary": "#436a00",
+                        "on-tertiary": "#562f00"
+                    },
+                    fontFamily: {
+                        "headline": ["Epilogue"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(21, 26, 31, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .text-glow-primary {
+            text-shadow: 0 0 20px rgba(188, 255, 95, 0.3);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 50% 50%, rgba(188, 255, 95, 0.08) 0%, transparent 70%);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0a0f13]/60 backdrop-blur-xl shadow-[0_0_40px_rgba(188,255,95,0.06)] py-5">
+<div class="flex justify-between items-center px-8 h-20 w-full max-w-screen-2xl mx-auto">
+<div class="text-2xl font-black text-[#bcff5f] tracking-tighter font-['Epilogue'] uppercase">KINETIC</div>
+<nav class="hidden md:flex items-center space-x-8 font-label text-sm uppercase tracking-widest">
+<a class="text-slate-400 hover:text-white transition-colors" href="#">Dashboard</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#">Activity</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#">History</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#">Profile</a>
+</nav>
+<div class="flex items-center space-x-4">
+<button class="p-2 text-[#bcff5f] hover:bg-[#bcff5f]/10 rounded-lg transition-all active:scale-95">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="h-10 w-10 rounded-full bg-surface-container overflow-hidden border-2 border-primary/20">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="close-up portrait of a confident athletic woman with a focused expression and athletic wear" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCc8Pdy1F5pPI3D3ETqEjE1AwGuEsZtTVoeKR6NBIpZ6mmWzCL0XhZbIv9w-qrgtTsklRxWR3DmB5RP4YZWd961YULxHWweys4Ot2hgdYiiGV85rw_axMLhd_4He41wYA-FN2bFQWy7QqzugjgVmwV1Qc84GPGLwRrG3sdBZgchtWAdLVk28CbSh_8PX58MEWDEeJw2ZUjqZUdeUMbsYv2G6E8oA2z4T-B5BvyMQSdcRyHlpvwrCrrkVoAMP2JSQU4c6e4C3q_NtFQ"/>
+</div>
+</div>
+</div>
+<div class="h-[1px] w-full bg-gradient-to-r from-transparent via-primary/20 to-transparent"></div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center justify-center px-6 py-20 overflow-hidden hero-gradient">
+<div class="absolute inset-0 z-0">
+<div class="absolute top-1/4 -left-20 w-96 h-96 bg-primary/10 rounded-full blur-[120px]"></div>
+<div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-secondary/10 rounded-full blur-[120px]"></div>
+</div>
+<div class="relative z-10 max-w-5xl w-full text-center">
+<div class="inline-flex items-center space-x-2 bg-white/5 border border-white/10 px-4 py-2 rounded-full mb-8 backdrop-blur-md">
+<span class="flex h-2 w-2 rounded-full bg-primary animate-pulse"></span>
+<span class="text-xs font-bold tracking-widest uppercase text-on-surface-variant font-label">V2.0 Now Live</span>
+</div>
+<h1 class="font-headline text-6xl md:text-8xl lg:text-9xl font-black tracking-tighter uppercase leading-[0.85] mb-8 text-glow-primary">
+                    Your Next Step <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-secondary to-primary bg-[length:200%_auto]">Starts Here.</span>
+</h1>
+<p class="max-w-2xl mx-auto text-on-surface-variant text-lg md:text-xl font-medium mb-12 leading-relaxed">
+                    Track every stride, smash your goals, and master your fitness journey with real-time analytics designed for elite performance.
+                </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<button class="group relative px-10 py-5 bg-primary text-on-primary font-bold rounded-full overflow-hidden transition-all hover:scale-105 active:scale-95 shadow-[0_20px_40px_rgba(188,255,95,0.2)]">
+<span class="relative z-10 flex items-center gap-2 text-lg">
+                            Get Started Free
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</span>
+<div class="absolute inset-0 bg-gradient-to-r from-white/0 via-white/20 to-white/0 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
+</button>
+<button class="px-10 py-5 bg-surface-container border border-outline-variant/30 text-on-surface font-bold rounded-full transition-all hover:bg-surface-bright active:scale-95">
+                        How it Works
+                    </button>
+</div>
+<!-- Floating Stats Mockup -->
+<div class="mt-20 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+<div class="glass-card p-6 rounded-lg text-left">
+<div class="text-primary text-sm font-label uppercase font-bold tracking-widest mb-1">Steps</div>
+<div class="text-4xl font-headline font-black tracking-tighter">12,482</div>
+</div>
+<div class="glass-card p-6 rounded-lg text-left">
+<div class="text-secondary text-sm font-label uppercase font-bold tracking-widest mb-1">Pace</div>
+<div class="text-4xl font-headline font-black tracking-tighter">7'24"</div>
+</div>
+<div class="glass-card p-6 rounded-lg text-left">
+<div class="text-tertiary text-sm font-label uppercase font-bold tracking-widest mb-1">BPM</div>
+<div class="text-4xl font-headline font-black tracking-tighter">142</div>
+</div>
+<div class="glass-card p-6 rounded-lg text-left">
+<div class="text-primary text-sm font-label uppercase font-bold tracking-widest mb-1">Streak</div>
+<div class="text-4xl font-headline font-black tracking-tighter">14d</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Feature Bento Grid -->
+<section class="py-32 px-6 max-w-screen-2xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-8">
+<div class="max-w-2xl">
+<h2 class="font-headline text-4xl md:text-6xl font-black uppercase tracking-tighter mb-4">Precision <br/>Engineering</h2>
+<p class="text-on-surface-variant text-lg">Every feature is built to give you a competitive edge, turning raw data into actionable kinetic energy.</p>
+</div>
+<div class="hidden md:block h-[1px] flex-grow mx-12 bg-outline-variant/20"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Main Feature Card -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-lg aspect-[16/9] md:aspect-auto">
+<img alt="Running Activity" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="high-action shot of an athlete running on a modern track at dusk with cool blue and neon green lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5H1RvUNtlAj6S-GSz6c9jyJc0ek-QUvJazMMiHatdLYZXBKFeDEe-sOrVnLZyfxzid9zpUs1giOqu1T-yiTl3mnjbKb7mDbb-I9oK4Iwk61CW0DfPc1HIvhFWt_C-xQYgpBd78-97y_JoEXgmJjl0xs5UxoWaEdxxsHH_l_LlDKpM-Mpw53N5Zwwq1Z0O3OQ2Bf7f3D2yRG95gks0ymKOlgGrypHha-fEvuVoAMVfSDcRwFF3w64u8OW9ivuBLPhRh4z7P78Gvx4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-10 max-w-lg">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center mb-6">
+<span class="material-symbols-outlined">route</span>
+</div>
+<h3 class="font-headline text-3xl font-black uppercase mb-4">Real-time Step Tracking</h3>
+<p class="text-on-surface-variant text-lg">Ultra-low latency tracking that captures every movement with military-grade precision using AI-enhanced gait analysis.</p>
+</div>
+</div>
+<!-- Secondary Feature Card -->
+<div class="md:col-span-4 glass-card p-10 rounded-lg flex flex-col justify-between border border-primary/5">
+<div>
+<div class="w-12 h-12 rounded-full bg-secondary/20 text-secondary flex items-center justify-center mb-8">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<h3 class="font-headline text-3xl font-black uppercase mb-4 leading-tight">Smart Activity Modes</h3>
+<p class="text-on-surface-variant leading-relaxed">Automatically detects walking, running, cycling, or swimming to switch tracking protocols instantly.</p>
+</div>
+<div class="mt-12 flex items-center space-x-2">
+<div class="h-1 flex-grow bg-secondary/20 rounded-full overflow-hidden">
+<div class="h-full w-2/3 bg-secondary"></div>
+</div>
+<span class="font-label font-bold text-secondary">ACTIVE</span>
+</div>
+</div>
+<!-- Bottom Bento Row -->
+<div class="md:col-span-5 glass-card p-10 rounded-lg border border-primary/5">
+<div class="flex justify-between items-start mb-12">
+<div class="w-12 h-12 rounded-full bg-tertiary/20 text-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined">bar_chart</span>
+</div>
+<div class="text-right">
+<span class="text-3xl font-headline font-black text-tertiary">+24%</span>
+<div class="text-xs font-label uppercase text-on-surface-variant font-bold tracking-widest">Growth</div>
+</div>
+</div>
+<h3 class="font-headline text-3xl font-black uppercase mb-4">Visual Analytics</h3>
+<p class="text-on-surface-variant leading-relaxed mb-8">Deep-dive into your performance with interactive 3D charts and predictive goal-setting algorithms.</p>
+<div class="flex gap-2 items-end h-24">
+<div class="w-full bg-primary/20 rounded-t-sm h-1/2 transition-all hover:bg-primary/40"></div>
+<div class="w-full bg-primary/20 rounded-t-sm h-3/4 transition-all hover:bg-primary/40"></div>
+<div class="w-full bg-primary/20 rounded-t-sm h-2/3 transition-all hover:bg-primary/40"></div>
+<div class="w-full bg-primary/20 rounded-t-sm h-full transition-all hover:bg-primary/40"></div>
+<div class="w-full bg-primary/20 rounded-t-sm h-4/5 transition-all hover:bg-primary/40"></div>
+</div>
+</div>
+<div class="md:col-span-7 group relative overflow-hidden rounded-lg">
+<img alt="Training Lifestyle" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="atmospheric photo of a professional athlete tying laces of high-performance running shoes in a dimly lit futuristic gym" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1dtR6ufcsjnazyjSRa_gKpq-MrrV0-NW2zc4o_qA46JAOQqrsC-Bgy68ZqJYdKASkLS9UKFh-421KwnQfxCJBUzy0Lk_IY1w9yPndb5R3N_M3h6Yf7UClgTKu2PBW5E8lfox0LmJMeCY2XmeMWYFoMS0Z__MGBK5FzLUKl2FKZ9Ge2i03u-IF_7PjtpNJNuvE-0s25q9Lm920FKEzslju1JpBu5Gz6RJYSoXLGq1Zr2ZstXlqYgvLTEVTtHfjGY6Hr2UJ0zaO7sU"/>
+<div class="absolute inset-0 bg-secondary/20 mix-blend-overlay"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-background/90 via-background/20 to-transparent p-10 flex flex-col justify-center">
+<h3 class="font-headline text-3xl font-black uppercase mb-4 text-glow-primary">Elite Community</h3>
+<p class="text-on-surface-variant max-w-xs text-lg">Join 2.5 million athletes pushing boundaries and sharing momentum across the globe.</p>
+<button class="mt-8 self-start px-6 py-3 rounded-full border-2 border-primary text-primary font-bold hover:bg-primary hover:text-on-primary transition-all">Explore Teams</button>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-32 px-6">
+<div class="max-w-5xl mx-auto glass-card rounded-xl overflow-hidden relative border border-white/5">
+<div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-primary/10 to-transparent hidden lg:block"></div>
+<div class="relative z-10 p-12 lg:p-20 flex flex-col items-center text-center">
+<h2 class="font-headline text-5xl md:text-7xl font-black uppercase tracking-tighter mb-8 leading-none">
+                        Ready to break <br/><span class="text-primary">Your Limit?</span>
+</h2>
+<p class="text-on-surface-variant text-xl mb-12 max-w-2xl">
+                        Stop measuring time. Start measuring impact. Download Kinetic and transform your device into a high-performance laboratory.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 w-full justify-center">
+<img alt="App Store" class="h-14 hover:scale-105 transition-all cursor-pointer" data-alt="Apple App Store download badge black and silver" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJ2NyhOWKYZLkInfJTJnuhrqPEdyV8wvUIThPwYBQSy2isdzsaD6zOIhoS9WJbzRc1IOtCKUPejmdoDqG3Jd9De5oJ_W0iaVkTM9LdCNb_7ZESzM84LxqQB9f-HUvfQa-TKeAgNITZaFLVgwPPrH3sHeYfywofE8_69p8wsykaaq2X2EUc_mHxHOgjReKnx5gXvylQSKGakVsttqAdIrWwBcyaXP2THefnFFkz4U8vQhCTtyLkBp-OdxIuBm9_2W-bt9spC0DOJBY"/>
+<img alt="Google Play" class="h-14 hover:scale-105 transition-all cursor-pointer" data-alt="Google Play Store download badge black" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8xiys2LWQgibI8HaIiazDOjfEN-1RsEZBZxlfrDirJCUg0VkBMGKU7TtW5tbvWUouy9m8N734b0WuANXoQfMw1kBsAb_pH1Pcm_O203ibbC_KEgtYOMDWPe1yYlLrHO3e9FjmFwx5fqN8M0hDE3BONH4I92hZfEujug5O2v_I90XwWDcanB_EmasfaxSYON0hisMTaE4rWBjk3rfndjWsOGoKGxmDZ5GcdRc9cx15RXNELxEKvMhYfjLOgg57sVDnkn8ysVYOxBU"/>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low pt-5 px-8">
+<div class="max-w-screen-2xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+<div class="md:col-span-1">
+<div class="text-3xl font-black text-primary tracking-tighter font-headline uppercase mb-6">KINETIC</div>
+<p class="text-on-surface-variant leading-relaxed">The pinnacle of performance tracking for the modern athlete.</p>
+</div>
+<div>
+<h4 class="font-bold uppercase tracking-widest text-sm mb-6 font-label">Platform</h4>
+<ul class="space-y-4 text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">Analytics</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Wearables</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Teams</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Premium</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold uppercase tracking-widest text-sm mb-6 font-label">Resources</h4>
+<ul class="space-y-4 text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">Training Hub</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Biomechanics</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Community</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Support</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold uppercase tracking-widest text-sm mb-6 font-label">Connect</h4>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+</div>
+<div class="h-[1px] w-full bg-outline-variant/10 mb-8"></div>
+<div class="flex flex-col md:flex-row justify-between items-center gap-4 text-on-surface-variant text-sm font-label uppercase tracking-widest">
+<span>© 2024 KINETIC PERFORMANCE LABS</span>
+<div class="flex gap-8">
+<a class="hover:text-white transition-colors" href="#">Privacy</a>
+<a class="hover:text-white transition-colors" href="#">Terms</a>
+<a class="hover:text-white transition-colors" href="#">Security</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-6 py-4 bg-[#0a0f13]/80 backdrop-blur-2xl rounded-t-[2rem] z-50 pb-safe shadow-[0_-10px_40px_rgba(0,0,0,0.5)]">
+<a class="flex flex-col items-center justify-center text-[#bcff5f] bg-[#bcff5f]/10 rounded-full p-3 active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 p-3 hover:text-[#bcff5f] transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined">fitness_center</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Activity</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 p-3 hover:text-[#bcff5f] transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined text-4xl">add_circle</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Start</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 p-3 hover:text-[#bcff5f] transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 p-3 hover:text-[#bcff5f] transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

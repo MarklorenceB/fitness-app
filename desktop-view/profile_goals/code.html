@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>KINETIC | Profile &amp; Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800;900&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-dim": "#0a0f13",
+              "on-secondary-fixed": "#003270",
+              "error-container": "#b92902",
+              "on-tertiary-fixed": "#281300",
+              "tertiary": "#ffa84f",
+              "secondary": "#679cff",
+              "on-primary-container": "#365700",
+              "on-tertiary-fixed-variant": "#573000",
+              "surface": "#0a0f13",
+              "on-error-container": "#ffd2c8",
+              "background": "#0a0f13",
+              "on-primary": "#3d6100",
+              "surface-bright": "#262d33",
+              "on-secondary-container": "#f7f7ff",
+              "on-primary-fixed-variant": "#3d6200",
+              "primary-container": "#a2f31f",
+              "inverse-surface": "#f7f9ff",
+              "tertiary-dim": "#ea8900",
+              "primary-dim": "#95e400",
+              "outline": "#72767b",
+              "secondary-fixed": "#bed2ff",
+              "surface-container-lowest": "#000000",
+              "error-dim": "#d53d18",
+              "surface-container-highest": "#21262c",
+              "surface-variant": "#21262c",
+              "on-error": "#450900",
+              "surface-container-low": "#0f1418",
+              "on-secondary": "#001f4a",
+              "primary-fixed-dim": "#95e400",
+              "on-secondary-fixed-variant": "#004da6",
+              "tertiary-fixed": "#ff9817",
+              "on-background": "#f1f4fa",
+              "secondary-dim": "#0070eb",
+              "secondary-container": "#005bc1",
+              "surface-container-high": "#1b2026",
+              "inverse-on-surface": "#51555a",
+              "primary": "#bcff5f",
+              "outline-variant": "#44484d",
+              "on-primary-fixed": "#294300",
+              "tertiary-fixed-dim": "#ee8b00",
+              "on-surface-variant": "#a8abb1",
+              "surface-container": "#151a1f",
+              "error": "#ff7351",
+              "tertiary-container": "#fe9400",
+              "on-surface": "#f1f4fa",
+              "secondary-fixed-dim": "#a9c4ff",
+              "on-tertiary-container": "#482600",
+              "surface-tint": "#bcff5f",
+              "primary-fixed": "#a2f31f",
+              "inverse-primary": "#436a00",
+              "on-tertiary": "#562f00"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-card {
+        background: rgba(21, 26, 31, 0.6);
+        backdrop-filter: blur(20px);
+      }
+      .custom-slider::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 24px;
+        height: 24px;
+        background: #bcff5f;
+        cursor: pointer;
+        border-radius: 50%;
+        box-shadow: 0 0 15px rgba(188, 255, 95, 0.4);
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0a0f13]/60 backdrop-blur-xl shadow-[0_0_40px_rgba(188,255,95,0.06)] py-5">
+<div class="flex justify-between items-center px-8 h-20 w-full max-w-screen-2xl mx-auto">
+<div class="text-2xl font-black text-[#bcff5f] tracking-tighter font-['Epilogue'] uppercase">KINETIC</div>
+<nav class="hidden md:flex gap-8">
+<a class="text-slate-400 hover:text-white transition-colors font-['Manrope'] font-bold uppercase tracking-widest text-xs" href="#">Dashboard</a>
+<a class="text-slate-400 hover:text-white transition-colors font-['Manrope'] font-bold uppercase tracking-widest text-xs" href="#">Activity</a>
+<a class="text-slate-400 hover:text-white transition-colors font-['Manrope'] font-bold uppercase tracking-widest text-xs" href="#">History</a>
+<a class="text-[#bcff5f] border-b-2 border-[#bcff5f] pb-1 font-['Manrope'] font-bold uppercase tracking-widest text-xs" href="#">Profile</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-on-surface-variant hover:bg-[#bcff5f]/10 rounded-lg transition-all p-2 active:scale-95 duration-200">notifications</button>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary/20">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="Close-up portrait of a determined young athlete with subtle sweat and professional studio lighting against a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0yAB4ILhpzL3lVqR7dqTEWch2sNm-JfKy6BVMm64l995LPmo_txOI00u9MsYXEHmpCLY-xbxDq4V9LBrCX4bdzRi4-n1pf8LmbDwXFiFdZl0h_DmCzuzkBXxrtk5EddMXwoCgBVXSarYskw_8T2HbNilL2PID3NQx8Eq6UrfSHTPHgLSARSUnOtfZ6bvRG7NFbJAaSQ99kkxqZNQJ8z_cRgr_RW53we42xFh15MGAjDjO7SOfZDF5TVSl6H4u1vEA04nDkN5fy00"/>
+</div>
+</div>
+</div>
+<div class="h-[1px] w-full bg-gradient-to-r from-transparent via-primary/10 to-transparent"></div>
+</header>
+<main class="pt-32 px-6 max-w-5xl mx-auto">
+<!-- Profile Hero Section -->
+<section class="flex flex-col md:flex-row items-center gap-8 mb-16">
+<div class="relative">
+<div class="w-32 h-32 md:w-48 md:h-48 rounded-full overflow-hidden border-4 border-primary shadow-[0_0_50px_rgba(188,255,95,0.2)]">
+<img alt="User" class="w-full h-full object-cover" data-alt="High-resolution close-up of a female runner's face, conveying focus and intensity, soft cinematic dark lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDttCuolqjTljTC9GpfqaCJouJcVNY_9A9BMcr9F3HzGPB2f3Ej4SKb-M5B159Ycfqzbje4qJe_8FcBUOUiVTHcnn4WmWvi8tI6gaZmNB027wqh6O7mR4L-7nXcR8Kmbf3XTbc88NdYMojyOCNsQ1G_rD9qY0klMHHz2bsquBQ3IwzRoJvAxyLFkqF1Nz8UdKAYMlV6iXHgGN7Maj2ko2rXwD-HYNx7-9bx7yx4spNHky0sjr0raP65RwEF5nCKOkfC4rn-HMNBNGY"/>
+</div>
+<button class="absolute bottom-2 right-2 bg-primary text-on-primary p-3 rounded-full shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-xl">edit</span>
+</button>
+</div>
+<div class="text-center md:text-left">
+<h1 class="font-headline text-5xl md:text-6xl font-black tracking-tighter uppercase text-on-surface mb-2">Elena Rossi</h1>
+<div class="flex flex-wrap justify-center md:justify-start gap-4">
+<span class="bg-primary/10 text-primary border border-primary/20 px-4 py-1 rounded-full font-bold text-sm tracking-widest uppercase">Elite Level 42</span>
+<span class="bg-secondary/10 text-secondary border border-secondary/20 px-4 py-1 rounded-full font-bold text-sm tracking-widest uppercase italic">Active Streak: 14 Days</span>
+</div>
+</div>
+</section>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Physical Stats Bento -->
+<div class="md:col-span-2 glass-card rounded-lg p-8">
+<div class="flex items-center gap-3 mb-8">
+<span class="material-symbols-outlined text-primary">analytics</span>
+<h2 class="font-headline text-xl font-bold tracking-tight uppercase">Physical Stats</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+<div class="bg-surface-container-high rounded-md p-6 border-l-4 border-primary">
+<p class="text-on-surface-variant font-bold text-xs uppercase tracking-widest mb-1">Age</p>
+<p class="font-headline text-4xl font-black text-on-surface">28 <span class="text-lg font-medium text-on-surface-variant">yrs</span></p>
+</div>
+<div class="bg-surface-container-high rounded-md p-6 border-l-4 border-secondary">
+<p class="text-on-surface-variant font-bold text-xs uppercase tracking-widest mb-1">Weight</p>
+<p class="font-headline text-4xl font-black text-on-surface">64.2 <span class="text-lg font-medium text-on-surface-variant">kg</span></p>
+</div>
+<div class="bg-surface-container-high rounded-md p-6 border-l-4 border-tertiary">
+<p class="text-on-surface-variant font-bold text-xs uppercase tracking-widest mb-1">Height</p>
+<p class="font-headline text-4xl font-black text-on-surface">172 <span class="text-lg font-medium text-on-surface-variant">cm</span></p>
+</div>
+</div>
+</div>
+<!-- Profile Completion -->
+<div class="glass-card rounded-lg p-8 flex flex-col items-center justify-center text-center">
+<div class="relative w-32 h-32 mb-6">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-surface-variant" cx="64" cy="64" fill="transparent" r="58" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-primary" cx="64" cy="64" fill="transparent" r="58" stroke="currentColor" stroke-dasharray="364.4" stroke-dashoffset="54.6" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="font-headline text-2xl font-black">85%</span>
+</div>
+</div>
+<h3 class="font-bold text-lg mb-2">Profile Maturity</h3>
+<p class="text-sm text-on-surface-variant">Complete your biometric data to unlock personalized AI insights.</p>
+</div>
+<!-- Daily Goal Setting -->
+<div class="md:col-span-3 glass-card rounded-lg p-8">
+<div class="flex items-center justify-between mb-8">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">ads_click</span>
+<h2 class="font-headline text-xl font-bold tracking-tight uppercase">Daily Step Goal</h2>
+</div>
+<span class="font-headline text-4xl font-black text-primary">12,500</span>
+</div>
+<input class="w-full h-2 bg-surface-container-highest rounded-full appearance-none cursor-pointer custom-slider" max="30000" min="2000" step="500" type="range" value="12500"/>
+<div class="flex justify-between mt-4 text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">
+<span>2,000 (Recovery)</span>
+<span>30,000 (Pro)</span>
+</div>
+</div>
+<!-- Account Settings List -->
+<div class="md:col-span-3 glass-card rounded-lg overflow-hidden">
+<div class="p-8 border-b border-outline-variant/10">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary">settings</span>
+<h2 class="font-headline text-xl font-bold tracking-tight uppercase">Account Settings</h2>
+</div>
+</div>
+<div class="divide-y divide-outline-variant/10">
+<button class="w-full flex items-center justify-between p-6 hover:bg-white/5 transition-colors group">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">mail</span>
+<div class="text-left">
+<p class="font-bold">Email Address</p>
+<p class="text-sm text-on-surface-variant">elena.rossi@performance.io</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-6 hover:bg-white/5 transition-colors group">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">lock</span>
+<div class="text-left">
+<p class="font-bold">Security &amp; Password</p>
+<p class="text-sm text-on-surface-variant">Last changed 3 months ago</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-6 hover:bg-white/5 transition-colors group">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">notifications_active</span>
+<div class="text-left">
+<p class="font-bold">Notification Preferences</p>
+<p class="text-sm text-on-surface-variant">Push, Email, and SMS</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-6 hover:bg-white/5 transition-colors group">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">sync</span>
+<div class="text-left">
+<p class="font-bold">Connected Apps</p>
+<p class="text-sm text-on-surface-variant">Apple Health, Strava</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Sticky Footer Action -->
+<div class="mt-12 mb-20 flex justify-end">
+<button class="bg-primary hover:bg-primary-dim text-on-primary font-headline font-black py-5 px-12 rounded-full uppercase tracking-widest flex items-center gap-3 transition-all active:scale-95 shadow-[0_10px_30px_rgba(188,255,95,0.3)]">
+                Save Changes
+                <span class="material-symbols-outlined">save</span>
+</button>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-[#0a0f13]/80 backdrop-blur-2xl flex justify-around items-center px-6 py-4 rounded-t-[2rem] z-50 shadow-[0_-10px_40px_rgba(0,0,0,0.5)]">
+<button class="flex flex-col items-center justify-center text-slate-500 p-3 hover:text-[#bcff5f] transition-all active:scale-90">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Dashboard</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-500 p-3 hover:text-[#bcff5f] transition-all active:scale-90">
+<span class="material-symbols-outlined">fitness_center</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Activity</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#bcff5f] bg-[#bcff5f]/10 rounded-full p-4 active:scale-90 animate-pulse">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="hidden">Start</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-500 p-3 hover:text-[#bcff5f] transition-all active:scale-90">
+<span class="material-symbols-outlined">history</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">History</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#bcff5f] bg-[#bcff5f]/10 rounded-full p-3 active:scale-90">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Profile</span>
+</button>
+</nav>
+</body></html>

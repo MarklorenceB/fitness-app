@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kinetic | Performance Analytics</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-fixed-dim": "#a9c4ff",
+              "on-secondary": "#001f4a",
+              "surface-dim": "#0a0f13",
+              "on-primary-container": "#365700",
+              "tertiary-dim": "#ea8900",
+              "surface-container-low": "#0f1418",
+              "surface-container-lowest": "#000000",
+              "on-primary-fixed": "#294300",
+              "secondary": "#679cff",
+              "secondary-container": "#005bc1",
+              "on-tertiary-fixed": "#281300",
+              "primary-fixed-dim": "#95e400",
+              "on-surface": "#f1f4fa",
+              "on-surface-variant": "#a8abb1",
+              "on-primary": "#3d6100",
+              "on-tertiary-container": "#482600",
+              "background": "#0a0f13",
+              "primary": "#bcff5f",
+              "tertiary": "#ffa84f",
+              "surface-container": "#151a1f",
+              "surface-bright": "#262d33",
+              "on-background": "#f1f4fa",
+              "on-secondary-fixed": "#003270",
+              "outline-variant": "#44484d",
+              "on-tertiary": "#562f00",
+              "surface-container-high": "#1b2026",
+              "tertiary-container": "#fe9400",
+              "on-error-container": "#ffd2c8",
+              "on-secondary-container": "#f7f7ff",
+              "primary-container": "#a2f31f",
+              "on-secondary-fixed-variant": "#004da6",
+              "inverse-on-surface": "#51555a",
+              "inverse-surface": "#f7f9ff",
+              "surface-tint": "#bcff5f",
+              "on-primary-fixed-variant": "#3d6200",
+              "error": "#ff7351",
+              "on-error": "#450900",
+              "outline": "#72767b",
+              "error-container": "#b92902",
+              "inverse-primary": "#436a00",
+              "surface-variant": "#21262c",
+              "primary-dim": "#95e400",
+              "on-tertiary-fixed-variant": "#573000",
+              "tertiary-fixed-dim": "#ee8b00",
+              "surface-container-highest": "#21262c",
+              "tertiary-fixed": "#ff9817",
+              "error-dim": "#d53d18",
+              "primary-fixed": "#a2f31f",
+              "secondary-fixed": "#bed2ff",
+              "surface": "#0a0f13",
+              "secondary-dim": "#0070eb"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .glass-card {
+        background: rgba(21, 26, 31, 0.6);
+        backdrop-filter: blur(20px);
+      }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0a0f13]/60 backdrop-blur-xl flex items-center justify-between px-6 py-5 shadow-[0_0_40px_rgba(188,255,95,0.06)]">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden outline outline-2 outline-primary/20">
+<img class="w-full h-full object-cover" data-alt="Close up portrait of a professional athlete with intense focus, dramatic lighting, high contrast photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAemZ-8bXyKy1ANfWitwBlEOy4CL9EkxONHQ8MgeMbgsHUEG2t7MnGGcgrtwYHRgCPmo8lkrV4ppd_O_QzHFKInBGuBHyRTnUyng3zrKedPR8TeoHxzOQbOSBGHFSHyxuvVBf03CSrk9-6IWw2eh5o-Hj1zN6GAOyv5EkjgQnulxBiBIlUofo7__SzeuCkprb03tgrzizYJrU3w9e1ye6lSUm4CPx-3nJhAmn6tqo6PQIdUDxXRYnXPALlAy0z4Em9KOJAU1YIT5AY"/>
+</div>
+</div>
+<h1 class="font-['Epilogue'] font-black tracking-tighter uppercase text-2xl italic text-[#bcff5f]">KINETIC</h1>
+<button class="text-[#bcff5f] active:scale-95 duration-200 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined">bolt</span>
+</button>
+</header>
+<main class="pt-24 px-6 space-y-8">
+<!-- Hero Section: Pulse & Performance -->
+<section>
+<div class="flex justify-between items-end mb-4">
+<div>
+<span class="font-label text-primary text-xs tracking-[0.2em] font-bold uppercase">Weekly Momentum</span>
+<h2 class="font-headline text-4xl font-black tracking-tighter mt-1">PULSE</h2>
+</div>
+<div class="text-right">
+<span class="text-3xl font-headline font-black text-secondary tracking-tighter">14.2<span class="text-sm font-bold text-on-surface-variant ml-1 uppercase">HRS</span></span>
+</div>
+</div>
+<!-- Weekly Chart (Bento Style) -->
+<div class="grid grid-cols-7 gap-2 h-48 items-end p-6 glass-card rounded-lg relative overflow-hidden">
+<!-- Decorative background pulse -->
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="flex flex-col items-center gap-2 group h-full justify-end">
+<div class="w-full bg-surface-container-highest rounded-t-full h-[40%] group-hover:bg-primary/20 transition-colors"></div>
+<span class="font-label text-[10px] text-on-surface-variant">M</span>
+</div>
+<div class="flex flex-col items-center gap-2 group h-full justify-end">
+<div class="w-full bg-surface-container-highest rounded-t-full h-[65%] group-hover:bg-primary/20 transition-colors"></div>
+<span class="font-label text-[10px] text-on-surface-variant">T</span>
+</div>
+<div class="flex flex-col items-center gap-2 group h-full justify-end">
+<div class="w-full bg-primary rounded-t-full h-[85%] shadow-[0_0_20px_rgba(188,255,95,0.3)]"></div>
+<span class="font-label text-[10px] text-primary font-bold">W</span>
+</div>
+<div class="flex flex-col items-center gap-2 group h-full justify-end">
+<div class="w-full bg-surface-container-highest rounded-t-full h-[45%] group-hover:bg-primary/20 transition-colors"></div>
+<span class="font-label text-[10px] text-on-surface-variant">T</span>
+</div>
+<div class="flex flex-col items-center gap-2 group h-full justify-end">
+<div class="w-full bg-surface-container-highest rounded-t-full h-[75%] group-hover:bg-primary/20 transition-colors"></div>
+<span class="font-label text-[10px] text-on-surface-variant">F</span>
+</div>
+<div class="flex flex-col items-center gap-2 group h-full justify-end">
+<div class="w-full bg-secondary rounded-t-full h-[95%] shadow-[0_0_20px_rgba(103,156,255,0.3)]"></div>
+<span class="font-label text-[10px] text-on-surface-variant">S</span>
+</div>
+<div class="flex flex-col items-center gap-2 group h-full justify-end">
+<div class="w-full bg-surface-container-highest rounded-t-full h-[30%] group-hover:bg-primary/20 transition-colors"></div>
+<span class="font-label text-[10px] text-on-surface-variant">S</span>
+</div>
+</div>
+</section>
+<!-- Achievement Badges (Asymmetric Scroll) -->
+<section>
+<h3 class="font-headline text-lg font-bold tracking-tight mb-4 flex items-center gap-2">
+                RECORDS <span class="h-px flex-1 bg-outline-variant/30"></span>
+</h3>
+<div class="flex gap-4 overflow-x-auto pb-4 no-scrollbar">
+<div class="flex-none w-32 aspect-square glass-card rounded-lg flex flex-col items-center justify-center p-4 border-t border-white/5">
+<div class="w-12 h-12 rounded-full bg-tertiary/20 flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<span class="font-label text-[10px] text-on-surface-variant text-center leading-tight">Fastest 5K</span>
+<span class="font-headline text-sm font-black text-tertiary">19:42</span>
+</div>
+<div class="flex-none w-32 aspect-square glass-card rounded-lg flex flex-col items-center justify-center p-4 border-t border-white/5">
+<div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+<span class="font-label text-[10px] text-on-surface-variant text-center leading-tight">Streak</span>
+<span class="font-headline text-sm font-black text-primary">12 DAYS</span>
+</div>
+<div class="flex-none w-32 aspect-square glass-card rounded-lg flex flex-col items-center justify-center p-4 border-t border-white/5 opacity-50">
+<div class="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-secondary">distance</span>
+</div>
+<span class="font-label text-[10px] text-on-surface-variant text-center leading-tight">Distance</span>
+<span class="font-headline text-sm font-black">250 MI</span>
+</div>
+</div>
+</section>
+<!-- Recent History (Editorial List) -->
+<section class="space-y-4">
+<h3 class="font-headline text-lg font-bold tracking-tight flex items-center gap-2">
+                HISTORY <span class="h-px flex-1 bg-outline-variant/30"></span>
+</h3>
+<div class="space-y-3">
+<!-- Activity Item 1 -->
+<div class="glass-card p-5 rounded-lg flex items-center gap-5 group active:scale-[0.98] transition-all">
+<div class="w-14 h-14 rounded-full overflow-hidden shrink-0">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="Intense athlete doing core workout in a dark moody gym environment with green lighting accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBGE6_kUvDRBmVit4fwQtDaXyIYwrrbXCg8gN6kQAwCWU_ATYgReH4k6DdnT3ER1u5zfKwSYzkRV5_SvCrnpmuHpM4FVJIEhrFnVGjIVwUjFGrD6fn0dyRcaNSx-Aff9rV9zA6mI1FVuBWPEKnvOB6EsIanm28aZstRlown2bsT6plY8ND86-Qu4_2fZ8UmEZQ_gfsburaVUhEkW6hL41qLyHkZwtOpOPh7OyD2r7uDLhKDxmboSvqIlfZWcZfvNwwUcHEMnjLUtE"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<h4 class="font-headline font-black text-lg tracking-tight truncate uppercase">Upper Body Blast</h4>
+<span class="font-label text-[10px] text-on-surface-variant uppercase">Today</span>
+</div>
+<div class="flex gap-4 mt-1">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-sm">schedule</span>
+<span class="font-label text-xs text-on-surface-variant">45m</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-sm">local_fire_department</span>
+<span class="font-label text-xs text-on-surface-variant">320 kcal</span>
+</div>
+</div>
+</div>
+<div class="shrink-0 text-[#bcff5f]">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+<!-- Activity Item 2 -->
+<div class="glass-card p-5 rounded-lg flex items-center gap-5 group active:scale-[0.98] transition-all">
+<div class="w-14 h-14 rounded-full overflow-hidden shrink-0">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="Person running on a scenic mountain trail during early morning blue hour with cool atmospheric lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDF8l71YXyILdQHcDyqIy7ez4XdoRcB6t1Cp44YyIgtPTqn8_nvKDp2yVyP54y2CM5QaP-TzgY-f1btyAewo0hPhGyteTy9mAmIdqW6uEHPBlEbghDtP0RNA8y1v0MBg78AtKxyOaEH8Q4qekQ0oQR-zmT7VrJnDv5GA5DiWdCdzYqcPqHVBNZJ9sNvImnfrEUA1FxybZ5s0x4vHqyh-oE0xuXtnMwzk5lZ-FFvdWmIbmmOv6UFHg3DfSklm0thP_F4zuVYQeG-uBQ"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<h4 class="font-headline font-black text-lg tracking-tight truncate uppercase">Morning Trail Run</h4>
+<span class="font-label text-[10px] text-on-surface-variant uppercase">Yesterday</span>
+</div>
+<div class="flex gap-4 mt-1">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-sm">distance</span>
+<span class="font-label text-xs text-on-surface-variant">6.2 mi</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-sm">pace</span>
+<span class="font-label text-xs text-on-surface-variant">8:12 /mi</span>
+</div>
+</div>
+</div>
+<div class="shrink-0 text-[#bcff5f]">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+<!-- Activity Item 3 -->
+<div class="glass-card p-5 rounded-lg flex items-center gap-5 group active:scale-[0.98] transition-all">
+<div class="w-14 h-14 rounded-full overflow-hidden shrink-0">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="Detail of professional sports equipment in a dimly lit high-end fitness studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkO7cyCskzJTLV9E_HOWNSVH7PSqBNrnbg2EGwq9S5TEO03kbMMYRFfSdZ939fYxBDOgR8CqLaSGmo2Ra7KiEUQTRgDVESuL89HAHskTXY4dneYAKou0NxtKrq6QWLy_G3WHgXVhs_UYSVYTWaLWvdpTnW7l3vzOfFtleEOuMWGqs54KlTI3GlFVPNAmQW7TDk1H1tMU2dzQRv86miySMD-_zdsTX8qKzZeI-PVG59QLt1ADUsZm4qFK6aWK2ip-7gIsg1oh33yF8"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<h4 class="font-headline font-black text-lg tracking-tight truncate uppercase">HIIT Recovery</h4>
+<span class="font-label text-[10px] text-on-surface-variant uppercase">Oct 24</span>
+</div>
+<div class="flex gap-4 mt-1">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-sm">favorite</span>
+<span class="font-label text-xs text-on-surface-variant">118 bpm</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-sm">bolt</span>
+<span class="font-label text-xs text-on-surface-variant">Moderate</span>
+</div>
+</div>
+</div>
+<div class="shrink-0 text-[#bcff5f]">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pt-4 bg-[#0a0f13]/80 backdrop-blur-2xl z-50 rounded-t-[2rem] shadow-[0_-10px_40px_rgba(0,0,0,0.4)]">
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#bcff5f] transition-colors active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1">grid_view</span>
+<span class="font-['Manrope'] font-bold text-[10px] tracking-widest uppercase">DASH</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#bcff5f] transition-colors active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1">fitness_center</span>
+<span class="font-['Manrope'] font-bold text-[10px] tracking-widest uppercase">TRAIN</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#bcff5f] bg-[#bcff5f]/10 rounded-full px-4 py-2 active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="font-['Manrope'] font-bold text-[10px] tracking-widest uppercase">PULSE</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#bcff5f] transition-colors active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1">settings</span>
+<span class="font-['Manrope'] font-bold text-[10px] tracking-widest uppercase">GEAR</span>
+</a>
+</nav>
+</body></html>
